@@ -1,0 +1,66 @@
+{
+  "what": "Margin rubric. What a correct answer to one lesson question needs and what each score means, written by Margin on a teacher's key. Keyed by a fingerprint of the question; no question text, no student work, no names.",
+  "version": "1.55.277",
+  "key": "1jjz0gtfuhrwx",
+  "points": 0,
+  "grade": 0,
+  "rubric": {
+    "asks": "How Iran's geography shaped its history, proved with one researched event",
+    "note": "Students researched their own Iran timelines, so the specific event will differ; judge any accurate Iranian event, not a fixed one.",
+    "anyOf": null,
+    "criteria": [
+      {
+        "term": "Iranian geography named",
+        "needs": "Names a real geographic fact about Iran, such as its location between Southwest, Central, and South Asia, the Persian Gulf, mountains, deserts, or oil-rich land."
+      },
+      {
+        "term": "Specific event or development",
+        "needs": "Names one actual event or development from Iran's history, such as the Persian Empire, Silk Road trade, an invasion, oil development, or a modern political change."
+      },
+      {
+        "term": "Geography-to-history link",
+        "needs": "Explains how that geographic feature helped cause, shape, or allow the event, not just that both exist."
+      },
+      {
+        "term": "Accuracy",
+        "needs": "The geography and the event are stated correctly and genuinely connect, with no invented dates, names, or causes."
+      }
+    ],
+    "bands": [
+      {
+        "score": 4,
+        "means": "Names Iran's geography and a real event, and clearly explains how the geography shaped that event. All accurate."
+      },
+      {
+        "score": 3,
+        "means": "Has three of the four: usually geography and a correct event, but the cause-and-effect link stays vague."
+      },
+      {
+        "score": 2,
+        "means": "Names Iran's geography and maybe an event, with no explanation of how one affected the other."
+      },
+      {
+        "score": 1,
+        "means": "Writes about Iran but names no geographic feature and makes no geography-history connection."
+      }
+    ],
+    "examples": [
+      {
+        "score": 4,
+        "answer": "Iran has lots of oil in the southwest near the Persian Gulf. Because of that oil, Britain controlled Iran's oil company for years, and in 1951 Iran's government nationalized the oil to take it back. So Iran's geography pulled in foreign powers and caused big political fights."
+      },
+      {
+        "score": 3,
+        "answer": "Iran sits between Southwest Asia, Central Asia, and South Asia and has big mountains. The Persian Empire grew huge and ruled a lot of land. Geography definitely had an effect on that."
+      },
+      {
+        "score": 2,
+        "answer": "Iran is next to the Persian Gulf and it has mountains and deserts. Its location has always been really important."
+      },
+      {
+        "score": 1,
+        "answer": "Iran has a super long history and there were a lot of empires and leaders there over thousands of years."
+      }
+    ]
+  }
+}
