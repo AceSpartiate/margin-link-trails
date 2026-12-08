@@ -1,0 +1,66 @@
+{
+  "what": "Margin rubric. What a correct answer to one lesson question needs and what each score means, written by Margin on a teacher's key. Keyed by a fingerprint of the question; no question text, no student work, no names.",
+  "version": "1.55.277",
+  "key": "1xkaydl1uf0j0h",
+  "points": 0,
+  "grade": 0,
+  "rubric": {
+    "asks": "One way a geographic feature shaped the assigned country's history, with evidence",
+    "note": "Groups study different countries (Turkey or Afghanistan), so accept any accurate feature-to-history link from either; also note the two article titles are swapped, so Turkey content appears under the Afghanistan title and vice versa.",
+    "anyOf": null,
+    "criteria": [
+      {
+        "term": "Country named",
+        "needs": "The answer makes clear which assigned country it is about, Turkey or Afghanistan."
+      },
+      {
+        "term": "Specific geographic feature",
+        "needs": "Names a particular physical feature or location, such as the Bosphorus Strait, the position between Europe and Asia, mountain ranges and passes, or the position between Central, South, and Southwest Asia."
+      },
+      {
+        "term": "Historical connection",
+        "needs": "Explains one clear way that feature affected history, such as trade, movement of people or armies, invasion, or political control."
+      },
+      {
+        "term": "Supporting evidence",
+        "needs": "Backs the connection with a specific detail from the video or reading, such as Constantinople or Istanbul as an Ottoman or Byzantine capital, Silk Road cities like Balkh or Herat, Mehmed II's capture of Constantinople in 1453, or British and Russian rivalry over Afghanistan."
+      }
+    ],
+    "bands": [
+      {
+        "score": 4,
+        "means": "Names the country and a specific feature, explains one clear way it shaped history, and gives supporting evidence."
+      },
+      {
+        "score": 3,
+        "means": "Has all but one part — usually the specific evidence from reading or video is missing."
+      },
+      {
+        "score": 2,
+        "means": "Names the country and a feature, but the link to history stays general and has no evidence."
+      },
+      {
+        "score": 1,
+        "means": "Writes about geography or the country's past without tying a feature to any historical event."
+      }
+    ],
+    "examples": [
+      {
+        "score": 4,
+        "answer": "My country is Afghanistan. Its high mountains made travel hard, but the passes and valleys made routes people had to use. The reading says traders on the Silk Roads turned Balkh and Herat into big trade and culture centers."
+      },
+      {
+        "score": 3,
+        "answer": "My country is Turkey. It sits on the Bosphorus between Europe and Asia, so ships and land routes both went through it. That made it a center of trade and government."
+      },
+      {
+        "score": 2,
+        "answer": "Turkey has the Bosphorus Strait and it is between Europe and Asia. Geography really changed its history a lot."
+      },
+      {
+        "score": 1,
+        "answer": "Geography matters because mountains and water change how people live and travel. My country had a lot of history with empires."
+      }
+    ]
+  }
+}
