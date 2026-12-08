@@ -1,0 +1,54 @@
+{
+  "what": "Margin link trails. For a public site, the pages known on it and the words on the link. No page text, no student work, no names, no curriculum.",
+  "rule": "A map is only ever consulted for a host the teacher's own page linked, and every page in it is on that host. Margin enforces that when reading this, whatever the file says.",
+  "version": "1.55.277",
+  "checked": "2026-12-05",
+  "trails": {
+    "txsmartschools.tamu.edu": [
+      {
+        "href": "https://txsmartschools.tamu.edu",
+        "label": ""
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/Apples2Apples",
+        "label": "Apples2Apples"
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/help/glossary.php",
+        "label": "Glossary"
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/help/tutorials.php",
+        "label": "Tutorials"
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/highlights",
+        "label": "HIGHLIGHTS"
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/highlights/smart-practices",
+        "label": "SMART Practices"
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/highlights/study.php",
+        "label": "The FAST Studies"
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/results",
+        "label": "RESULTS"
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/results/downloads.php",
+        "label": "Data Downloads"
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/results/previous.php",
+        "label": "Previous TXSmartSchools Results"
+      },
+      {
+        "href": "https://txsmartschools.tamu.edu/results/previousFAST.php",
+        "label": "Previous FAST Results"
+      }
+    ]
+  }
+}
